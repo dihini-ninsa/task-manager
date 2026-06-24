@@ -2,3 +2,5 @@ venv/
 __pycache__/
 *.pyc
 tasks.json
+config.bat
+node_modules
